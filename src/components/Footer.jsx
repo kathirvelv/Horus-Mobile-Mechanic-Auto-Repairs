@@ -86,7 +86,7 @@ export default function Footer() {
                 <Link to="/service-areas" className="text-slate-300 hover:text-brand-orange transition-colors">Triangle Service Coverage</Link>
               </li>
               <li>
-                <Link to="/about" className="text-slate-300 hover:text-brand-orange transition-colors">About LD-77 Horus Rig</Link>
+                <Link to="/about" className="text-slate-300 hover:text-brand-orange transition-colors">About Horus Rig</Link>
               </li>
               <li>
                 <Link to="/reviews" className="text-slate-300 hover:text-brand-orange transition-colors">5-Star Customer Reviews</Link>
@@ -161,7 +161,7 @@ export default function Footer() {
 
         {/* Bottom Copyright & Legal */}
         <div className="pt-8 border-t border-slate-800 text-xs text-slate-400 flex flex-col md:flex-row items-center justify-between gap-4">
-          <p>© 2026 LD-77 Horus Mobile Auto Repairs. All Rights Reserved.</p>
+          <p>© 2026 Horus Mobile Auto Repairs. All Rights Reserved.</p>
           <div className="flex items-center gap-4 text-[11px]">
             <span>Durham Mobile Auto Repair</span>
             <span>•</span>

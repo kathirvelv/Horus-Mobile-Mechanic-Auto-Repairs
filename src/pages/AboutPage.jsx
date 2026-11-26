@@ -11,13 +11,13 @@ export default function AboutPage() {
         <div className="bg-brand-navy rounded-3xl p-8 sm:p-14 text-white relative overflow-hidden shadow-xl">
           <div className="max-w-2xl">
             <span className="bg-brand-orange text-white text-xs font-black uppercase px-3 py-1 rounded-full mb-3 inline-block">
-              The Story of LD-77 Horus
+              The Story of Horus Mobile Mechanic
             </span>
             <h1 className="text-3xl sm:text-5xl font-black tracking-tight mb-4">
               Precision Protection & High-Speed Mobile Mechanics
             </h1>
             <p className="text-slate-200 text-base leading-relaxed mb-6">
-              Founded on the principle that honest, master-level auto repair should come to you—not the other way around. We built LD-77 Horus to free Triangle drivers from exorbitant towing charges and days trapped in dealership waiting rooms.
+              Founded on the principle that honest, master-level auto repair should come to you—not the other way around. We built Horus to free Triangle drivers from exorbitant towing charges and days trapped in dealership waiting rooms.
             </p>
             <div className="flex flex-wrap items-center gap-4 text-xs font-semibold text-slate-300">
               <span className="flex items-center gap-1.5">
@@ -75,7 +75,7 @@ export default function AboutPage() {
               A Complete Workshop on Wheels
             </h3>
             <p className="text-slate-300 text-xs sm:text-sm leading-relaxed mb-6">
-              Our custom outfitted LD-77 service vans carry heavy-duty industrial equipment designed to safely service your car anywhere:
+              Our custom outfitted Horus service vans carry heavy-duty industrial equipment designed to safely service your car anywhere:
             </p>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
@@ -117,7 +117,7 @@ export default function AboutPage() {
             className="inline-flex items-center gap-2 bg-brand-orange hover:bg-brand-orangeHover text-white px-7 py-3 rounded-xl font-bold text-sm shadow-md transition-all"
           >
             <Phone className="w-4 h-4 fill-white" />
-            <span>Speak with LD-77 Lead Mechanic: {BRAND.phone}</span>
+            <span>Speak with Horus Lead Mechanic: {BRAND.phone}</span>
           </a>
         </div>
       </div>

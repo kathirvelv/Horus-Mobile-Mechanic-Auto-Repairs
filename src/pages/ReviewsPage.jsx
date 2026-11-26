@@ -143,7 +143,7 @@ export default function ReviewsPage() {
               <div>
                 <h3 className="text-xl font-black text-brand-navy mb-1">Submit Customer Feedback</h3>
                 <p className="text-xs text-slate-500 mb-4">
-                  Share your experience with LD-77 Horus Mobile Mechanic.
+                  Share your experience with Horus Mobile Mechanic.
                 </p>
 
                 <form onSubmit={(e) => {

@@ -1,14 +1,14 @@
-// LD-77 Horus Mobile Mechanic Auto Repairs - Master Content Data
+// Horus Mobile Mechanic Auto Repairs - Master Content Data
 
 export const BRAND = {
-  name: "LD-77 Horus Mobile Mechanic Auto Repairs",
-  shortName: "LD-77 Horus Auto Repairs",
+  name: "Horus Mobile Mechanic Auto Repairs",
+  shortName: "Horus Auto Repairs",
   phone: "(919) 637-8833",
   phoneRaw: "9196378833",
   emergencyPhone: "(919) 637-8833",
   tagline: "Don’t Pay $150 for a Tow Truck. We Bring the Repair Shop to You!",
-  metaTitle: "Emergency Mobile Mechanic Durham | LD-77 Horus Auto Repairs",
-  metaDescription: "Stuck on the road or at the office? Save the $150 tow truck fee. LD-77 Horus Mobile Mechanic brings expert auto repairs straight to you in Durham, RTP, and Chapel Hill. Call (919) 637-8833 for 1-tap dispatch.",
+  metaTitle: "Emergency Mobile Mechanic Durham | Horus Auto Repairs",
+  metaDescription: "Stuck on the road or at the office? Save the $150 tow truck fee. Horus Mobile Mechanic brings expert auto repairs straight to you in Durham, RTP, and Chapel Hill. Call (919) 637-8833 for 1-tap dispatch.",
   email: "dispatch@durhammobileautorepair.com",
   domains: ["durhammobileautorepair.com", "horusmobilemechanic.com"],
   hours: "24/7 Roadside Emergency Breakdown Service • 7:00 AM – 9:00 PM Daily Scheduled Repairs",
@@ -237,7 +237,7 @@ export const REVIEWS = [
     rating: 5,
     date: "Verified Google Review • 2 months ago",
     service: "AC Compressor & Recharge",
-    text: "AC went out right during a 95-degree heatwave. Traditional shops told me it would take 4 days just to look at it. LD-77 Horus diagnosed the locked compressor in my driveway and replaced it the same afternoon. Ice cold air again!",
+    text: "AC went out right during a 95-degree heatwave. Traditional shops told me it would take 4 days just to look at it. Horus diagnosed the locked compressor in my driveway and replaced it the same afternoon. Ice cold air again!",
     vehicle: "2017 Hyundai Sonata",
     savings: "Same-Day Relief Without Garage Markup"
   },
@@ -256,12 +256,12 @@ export const REVIEWS = [
 
 export const FAQS = [
   {
-    q: "How fast can an LD-77 Horus mobile mechanic arrive at my location?",
+    q: "How fast can a Horus mobile mechanic arrive at my location?",
     a: "Our mobile repair vans patrol the Durham, RTP, and Chapel Hill areas daily. Depending on traffic and your exact location, our typical emergency response dispatch time is between 30 to 50 minutes. You will receive live SMS updates and direct mechanic phone contact."
   },
   {
     q: "Do I really save money compared to taking my car to a traditional garage?",
-    a: "Yes! A typical tow truck in Durham or RTP charges $120 to $175 just to hook up your vehicle and tow it to a shop. Plus, traditional brick-and-mortar garages carry huge facility overheads, which they pass onto you through high labor markups. With LD-77 Horus, we come directly to you, eliminating the tow fee entirely while offering competitive, transparent labor rates."
+    a: "Yes! A typical tow truck in Durham or RTP charges $120 to $175 just to hook up your vehicle and tow it to a shop. Plus, traditional brick-and-mortar garages carry huge facility overheads, which they pass onto you through high labor markups. With Horus, we come directly to you, eliminating the tow fee entirely while offering competitive, transparent labor rates."
   },
   {
     q: "Can you fix my car in an office parking lot or residential driveway?",
@@ -269,7 +269,7 @@ export const FAQS = [
   },
   {
     q: "What warranty do you provide on parts and labor?",
-    a: "We stand behind our workmanship 100%. Every repair performed by LD-77 Horus Mobile Mechanic is backed by our 12-Month / 12,000-Mile Parts & Labor Warranty. If anything fails due to part defect or installation, we return to your location to make it right at no cost."
+    a: "We stand behind our workmanship 100%. Every repair performed by Horus Mobile Mechanic is backed by our 12-Month / 12,000-Mile Parts & Labor Warranty. If anything fails due to part defect or installation, we return to your location to make it right at no cost."
   },
   {
     q: "What if the car needs heavy engine or transmission overhaul?",

@@ -14,7 +14,7 @@ export default function ContactPage() {
             Direct Dispatch Line
           </span>
           <h1 className="text-3xl sm:text-5xl font-black text-brand-navy tracking-tight">
-            Contact LD-77 Horus Mobile Dispatch
+            Contact Horus Mobile Dispatch
           </h1>
           <p className="text-slate-600 text-base mt-3">
             Have a question or need an on-site technician immediately? Reach our Durham dispatch coordinator directly.

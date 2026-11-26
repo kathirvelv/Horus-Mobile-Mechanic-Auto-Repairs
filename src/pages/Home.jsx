@@ -56,7 +56,7 @@ export default function Home() {
 
             {/* HERO SUBHEADLINE */}
             <p className="text-slate-200 text-lg sm:text-xl font-normal max-w-2xl mx-auto leading-relaxed mb-8">
-              LD-77 Horus Mobile Mechanic delivers rapid, on-site auto repairs to your home, office, or roadside. Expert fixes without the garage wait or the towing hassle.
+              Horus Mobile Mechanic delivers rapid, on-site auto repairs to your home, office, or roadside. Expert fixes without the garage wait or the towing hassle.
             </p>
 
             {/* CALL TO ACTIONS */}
@@ -123,7 +123,7 @@ export default function Home() {
               Fast, Frictionless Process
             </span>
             <h2 className="text-2xl sm:text-3xl font-black text-brand-navy tracking-tight mt-1">
-              How LD-77 Mobile Dispatch Works
+              How Horus Mobile Dispatch Works
             </h2>
             <p className="text-slate-600 text-sm mt-1">
               Skip the repair shop waiting lobby and the stress of a tow truck.
@@ -302,7 +302,7 @@ export default function Home() {
                 <tr>
                   <th className="w-[32%] p-4 sm:p-5 align-middle">Comparison Factor</th>
                   <th className="w-[34%] p-4 sm:p-5 bg-brand-navy text-white text-xs sm:text-sm font-black align-middle">
-                    LD-77 Horus Mobile Mechanic
+                    Horus Mobile Mechanic
                   </th>
                   <th className="w-[34%] p-4 sm:p-5 text-slate-500 align-middle">Traditional Dealership / Shop</th>
                 </tr>
@@ -417,7 +417,7 @@ export default function Home() {
             Stuck on the Roadside or at Work in RTP?
           </h2>
           <p className="text-white/90 text-sm sm:text-base max-w-xl mx-auto mb-6">
-            Don't waste $150 on a tow truck or lose your day at a noisy garage. Call LD-77 Horus now for rapid on-site dispatch.
+            Don't waste $150 on a tow truck or lose your day at a noisy garage. Call Horus now for rapid on-site dispatch.
           </p>
           <a
             href={`tel:${BRAND.phoneRaw}`}

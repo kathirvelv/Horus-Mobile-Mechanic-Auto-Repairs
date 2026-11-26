@@ -34,12 +34,11 @@ export default function Logo({
               <path d="M47 55 L47 67 C47 70 53 70 53 67 L53 55" stroke="#FFFFFF" strokeWidth="2.5" strokeLinecap="round"/>
               <path d="M60 54 Q65 65 57 73 Q49 79 43 72" stroke="url(#orangeGradB)" strokeWidth="3" strokeLinecap="round" fill="none"/>
             </g>
-            <rect x="34" y="80" width="32" height="11" rx="3" fill="#D9381E" />
-            <text x="50" y="88.5" fill="#FFFFFF" fontFamily="sans-serif" fontWeight="900" fontSize="7.5" textAnchor="middle">LD-77</text>
+            <path d="M42 80 L50 88 L58 80 Z" fill="#D9381E" />
           </svg>
         </div>
         <div className="flex flex-col">
-          <span className={`font-black tracking-wider text-sm leading-tight ${isDark ? 'text-white' : 'text-brand-navy'}`}>
+          <span className={`font-black tracking-wider text-base leading-tight ${isDark ? 'text-white' : 'text-brand-navy'}`}>
             HORUS
           </span>
           <span className="text-[10px] font-bold text-brand-orange uppercase tracking-wider">
@@ -76,21 +75,15 @@ export default function Logo({
             <path d="M47 55 L47 67 C47 70 53 70 53 67 L53 55" stroke="#FFFFFF" strokeWidth="2.5" strokeLinecap="round"/>
             <path d="M60 54 Q65 65 57 73 Q49 79 43 72" stroke="url(#orangeGradComp)" strokeWidth="3" strokeLinecap="round" fill="none"/>
           </g>
-          <rect x="34" y="80" width="32" height="11" rx="3" fill="#D9381E" />
-          <text x="50" y="88.5" fill="#FFFFFF" fontFamily="sans-serif" fontWeight="900" fontSize="7.5" textAnchor="middle">LD-77</text>
+          <path d="M42 80 L50 88 L58 80 Z" fill="#D9381E" />
         </svg>
       </div>
 
       {/* Typography */}
       <div className="flex flex-col">
-        <div className="flex items-center gap-1.5">
-          <span className="bg-brand-orange text-white text-[10px] font-black px-1.5 py-0.5 rounded tracking-wider shadow-sm">
-            LD-77
-          </span>
-          <span className={`font-black text-xl tracking-tight leading-none ${isDark ? 'text-white' : 'text-brand-navy'}`}>
-            HORUS
-          </span>
-        </div>
+        <span className={`font-black text-2xl tracking-tight leading-none ${isDark ? 'text-white' : 'text-brand-navy'}`}>
+          HORUS
+        </span>
         <span className="text-[11px] font-extrabold tracking-wider uppercase text-brand-orange leading-tight mt-0.5 whitespace-nowrap">
           Mobile Auto Repairs
         </span>

@@ -69,7 +69,7 @@ export default function IntakeForm({ title, subtitle, embedded = false }) {
 
     setTimeout(() => {
       // Generate randomized realistic dispatch ticket
-      const ticketNum = 'LD77-' + Math.floor(1000 + Math.random() * 9000);
+      const ticketNum = 'HORUS-' + Math.floor(1000 + Math.random() * 9000);
       setDispatchTicket(ticketNum);
       setSubmitting(false);
       setSubmitted(true);
