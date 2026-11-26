@@ -48,9 +48,9 @@ export default function CoverageMap() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center mb-12">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch mb-12">
           {/* Interactive Visual Map Representation */}
-          <div className="lg:col-span-7 bg-slate-900 rounded-3xl p-6 sm:p-8 text-white relative overflow-hidden shadow-2xl border border-slate-800">
+          <div className="lg:col-span-7 bg-slate-900 rounded-3xl p-6 sm:p-8 text-white relative overflow-hidden shadow-2xl border border-slate-800 flex flex-col justify-between">
             {/* Map Header */}
             <div className="flex items-center justify-between mb-4">
               <div className="flex items-center gap-2">
@@ -116,10 +116,10 @@ export default function CoverageMap() {
                 </g>
 
                 {/* 3. Chapel Hill (South-West) */}
-                <g transform="translate(160, 250)">
+                <g transform="translate(150, 260)">
                   <circle cx="0" cy="0" r="8" fill="#38BDF8" stroke="#FFFFFF" strokeWidth="2" />
-                  <text x="-12" y="-10" fill="#FFFFFF" fontWeight="800" fontSize="12" textAnchor="end" fontFamily="sans-serif">CHAPEL HILL</text>
-                  <text x="-12" y="3" fill="#94A3B8" fontWeight="600" fontSize="8" textAnchor="end" fontFamily="sans-serif">UNC & Residential</text>
+                  <text x="-12" y="-6" fill="#FFFFFF" fontWeight="800" fontSize="12" textAnchor="end" fontFamily="sans-serif">CHAPEL HILL</text>
+                  <text x="-12" y="8" fill="#94A3B8" fontWeight="600" fontSize="8" textAnchor="end" fontFamily="sans-serif">UNC &amp; Residential</text>
                 </g>
 
                 {/* Duke University (Near Durham) */}
@@ -147,18 +147,18 @@ export default function CoverageMap() {
           </div>
 
           {/* Region Details Col */}
-          <div className="lg:col-span-5 space-y-4">
+          <div className="lg:col-span-5 flex flex-col justify-between gap-4">
             {SERVICE_AREAS.map((area, idx) => (
               <div 
                 key={idx}
-                className="bg-slate-50 border border-slate-200 rounded-2xl p-5 hover:border-brand-orange/50 transition-all hover:shadow-md"
+                className="bg-slate-50 border border-slate-200 rounded-2xl p-5 hover:border-brand-orange/50 transition-all hover:shadow-md flex-1 flex flex-col justify-between"
               >
-                <div className="flex items-center justify-between mb-1.5">
-                  <h3 className="font-black text-brand-navy text-lg flex items-center gap-2">
-                    <MapPin className="w-4 h-4 text-brand-orange" />
-                    {area.region}
+                <div className="flex items-center justify-between gap-2 mb-1.5">
+                  <h3 className="font-black text-brand-navy text-base sm:text-lg flex items-center gap-2 truncate">
+                    <MapPin className="w-4 h-4 text-brand-orange flex-shrink-0" />
+                    <span className="truncate">{area.region}</span>
                   </h3>
-                  <span className="text-[11px] font-bold text-emerald-700 bg-emerald-100 px-2 py-0.5 rounded">
+                  <span className="text-[10px] sm:text-[11px] font-bold text-emerald-700 bg-emerald-100 px-2 py-0.5 rounded whitespace-nowrap flex-shrink-0">
                     {area.response}
                   </span>
                 </div>

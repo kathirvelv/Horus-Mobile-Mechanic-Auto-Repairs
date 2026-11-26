@@ -91,10 +91,10 @@ export default function Logo({
             HORUS
           </span>
         </div>
-        <span className="text-[11px] font-extrabold tracking-wider uppercase text-brand-orange leading-tight mt-0.5">
+        <span className="text-[11px] font-extrabold tracking-wider uppercase text-brand-orange leading-tight mt-0.5 whitespace-nowrap">
           Mobile Auto Repairs
         </span>
-        <span className={`text-[9px] tracking-widest uppercase font-semibold ${isDark ? 'text-slate-400' : 'text-slate-500'}`}>
+        <span className={`text-[9px] tracking-widest uppercase font-semibold whitespace-nowrap ${isDark ? 'text-slate-400' : 'text-slate-500'}`}>
           Durham • RTP • Chapel Hill
         </span>
       </div>

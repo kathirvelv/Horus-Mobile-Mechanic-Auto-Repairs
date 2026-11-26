@@ -156,7 +156,7 @@ export const SERVICE_AREAS = [
     region: "Durham, NC",
     tag: "Central Operations & Local Dispatch Hub",
     description: "Central operations, downtown Durham, Southpoint, Duke University campuses, North Durham, and all local residential neighborhoods.",
-    response: "30 - 45 Mins Average Dispatch",
+    response: "30 - 45 Min Dispatch ETA",
     popularLocations: [
       "Downtown Durham & American Tobacco Campus",
       "Duke University & Duke Hospital Complex",
@@ -170,7 +170,7 @@ export const SERVICE_AREAS = [
     region: "Research Triangle Park (RTP)",
     tag: "Corporate Campus & Highway Dispatches",
     description: "Corporate campus dispatches, employee parking decks, business parks, and roadside assistance along I-40, NC-147, and NC-54.",
-    response: "35 - 50 Mins Average Dispatch",
+    response: "35 - 50 Min Dispatch ETA",
     popularLocations: [
       "RTP Headquarters & Corporate Parks (Cisco, IBM, Lenovo, Biogen)",
       "I-40 Highway Corridor & NC-147 Triangle Expressway",
@@ -184,7 +184,7 @@ export const SERVICE_AREAS = [
     region: "Chapel Hill, NC",
     tag: "University & Residential Dispatches",
     description: "University locations, UNC-Chapel Hill campus, Franklin Street, residential areas, Meadowmont, Southern Village, and Carrboro.",
-    response: "35 - 50 Mins Average Dispatch",
+    response: "35 - 50 Min Dispatch ETA",
     popularLocations: [
       "UNC Chapel Hill Campus & Kenan Stadium Area",
       "Franklin Street & Downtown Chapel Hill",

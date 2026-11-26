@@ -283,7 +283,7 @@ export default function IntakeForm({ title, subtitle, embedded = false }) {
                   <div
                     key={opt.id}
                     onClick={() => handleSymptomToggle(opt.id)}
-                    className={`flex items-start gap-3 p-3 rounded-xl border text-xs cursor-pointer select-none transition-all ${
+                    className={`flex items-start gap-3 p-3 rounded-xl border text-xs cursor-pointer select-none transition-all h-full ${
                       isChecked
                         ? 'border-brand-orange bg-brand-orange/5 text-brand-navy font-semibold shadow-sm'
                         : 'border-slate-200 bg-white hover:bg-slate-50 text-slate-700'

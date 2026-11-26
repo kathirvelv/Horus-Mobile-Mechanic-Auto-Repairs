@@ -91,20 +91,20 @@ export default function Home() {
             </p>
 
             {/* Quick Trust Highlights Strip */}
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-3 mt-12 pt-8 border-t border-slate-700/60 text-left">
-              <div className="bg-slate-800/60 backdrop-blur rounded-xl p-3 border border-slate-700/50">
+            <div className="grid grid-cols-2 lg:grid-cols-4 gap-3.5 mt-12 pt-8 border-t border-slate-700/60 text-left">
+              <div className="bg-slate-800/60 backdrop-blur rounded-xl p-3.5 border border-slate-700/50 flex flex-col justify-center min-h-[76px]">
                 <span className="text-brand-orange font-black text-sm block">Save $150+</span>
                 <span className="text-[11px] text-slate-300">Zero towing fees charged</span>
               </div>
-              <div className="bg-slate-800/60 backdrop-blur rounded-xl p-3 border border-slate-700/50">
+              <div className="bg-slate-800/60 backdrop-blur rounded-xl p-3.5 border border-slate-700/50 flex flex-col justify-center min-h-[76px]">
                 <span className="text-brand-orange font-black text-sm block">30 - 45 Min ETA</span>
                 <span className="text-[11px] text-slate-300">Fast Triangle-wide response</span>
               </div>
-              <div className="bg-slate-800/60 backdrop-blur rounded-xl p-3 border border-slate-700/50">
+              <div className="bg-slate-800/60 backdrop-blur rounded-xl p-3.5 border border-slate-700/50 flex flex-col justify-center min-h-[76px]">
                 <span className="text-brand-orange font-black text-sm block">Upfront Pricing</span>
                 <span className="text-[11px] text-slate-300">Know cost before wrench turns</span>
               </div>
-              <div className="bg-slate-800/60 backdrop-blur rounded-xl p-3 border border-slate-700/50">
+              <div className="bg-slate-800/60 backdrop-blur rounded-xl p-3.5 border border-slate-700/50 flex flex-col justify-center min-h-[76px]">
                 <span className="text-brand-orange font-black text-sm block">12-Mo Warranty</span>
                 <span className="text-[11px] text-slate-300">Parts & labor backed 100%</span>
               </div>
@@ -132,39 +132,45 @@ export default function Home() {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 relative">
             {/* Step 1 */}
-            <div className="bg-slate-50 border border-slate-200 rounded-2xl p-6 relative card-hover-effect">
-              <span className="text-4xl font-black text-slate-200 absolute top-4 right-4">01</span>
-              <div className="w-12 h-12 rounded-xl bg-brand-orange/10 text-brand-orange flex items-center justify-center mb-4">
-                <Phone className="w-6 h-6" />
+            <div className="bg-slate-50 border border-slate-200 rounded-2xl p-6 relative card-hover-effect h-full flex flex-col justify-between">
+              <div>
+                <span className="text-4xl font-black text-slate-200 absolute top-4 right-4">01</span>
+                <div className="w-12 h-12 rounded-xl bg-brand-orange/10 text-brand-orange flex items-center justify-center mb-4">
+                  <Phone className="w-6 h-6" />
+                </div>
+                <h3 className="font-bold text-brand-navy text-lg mb-2">1. Call or Transmit Symptoms</h3>
+                <p className="text-xs text-slate-600 leading-relaxed">
+                  Dial (919) 637-8833 or submit the instant intake form with your vehicle year, symptoms, and exact Triangle address.
+                </p>
               </div>
-              <h3 className="font-bold text-brand-navy text-lg mb-2">1. Call or Transmit Symptoms</h3>
-              <p className="text-xs text-slate-600 leading-relaxed">
-                Dial (919) 637-8833 or submit the instant intake form with your vehicle year, symptoms, and exact Triangle address.
-              </p>
             </div>
 
             {/* Step 2 */}
-            <div className="bg-slate-50 border border-slate-200 rounded-2xl p-6 relative card-hover-effect">
-              <span className="text-4xl font-black text-slate-200 absolute top-4 right-4">02</span>
-              <div className="w-12 h-12 rounded-xl bg-brand-navy/10 text-brand-navy flex items-center justify-center mb-4">
-                <Car className="w-6 h-6 text-brand-navy" />
+            <div className="bg-slate-50 border border-slate-200 rounded-2xl p-6 relative card-hover-effect h-full flex flex-col justify-between">
+              <div>
+                <span className="text-4xl font-black text-slate-200 absolute top-4 right-4">02</span>
+                <div className="w-12 h-12 rounded-xl bg-brand-navy/10 text-brand-navy flex items-center justify-center mb-4">
+                  <Car className="w-6 h-6 text-brand-navy" />
+                </div>
+                <h3 className="font-bold text-brand-navy text-lg mb-2">2. Mobile Rig Dispatched</h3>
+                <p className="text-xs text-slate-600 leading-relaxed">
+                  Our certified mechanic arrives at your driveway, office parking lot, or roadside in 30-45 mins with parts and tools on board.
+                </p>
               </div>
-              <h3 className="font-bold text-brand-navy text-lg mb-2">2. Mobile Rig Dispatched</h3>
-              <p className="text-xs text-slate-600 leading-relaxed">
-                Our certified mechanic arrives at your driveway, office parking lot, or roadside in 30-45 mins with parts and tools on board.
-              </p>
             </div>
 
             {/* Step 3 */}
-            <div className="bg-slate-50 border border-slate-200 rounded-2xl p-6 relative card-hover-effect">
-              <span className="text-4xl font-black text-slate-200 absolute top-4 right-4">03</span>
-              <div className="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center mb-4">
-                <ShieldCheck className="w-6 h-6" />
+            <div className="bg-slate-50 border border-slate-200 rounded-2xl p-6 relative card-hover-effect h-full flex flex-col justify-between">
+              <div>
+                <span className="text-4xl font-black text-slate-200 absolute top-4 right-4">03</span>
+                <div className="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center mb-4">
+                  <ShieldCheck className="w-6 h-6" />
+                </div>
+                <h3 className="font-bold text-brand-navy text-lg mb-2">3. Repaired On-Site & Back on Road</h3>
+                <p className="text-xs text-slate-600 leading-relaxed">
+                  Review computerized scan, approve upfront pricing, watch the repair in real time, and drive away with 12-month warranty peace of mind.
+                </p>
               </div>
-              <h3 className="font-bold text-brand-navy text-lg mb-2">3. Repaired On-Site & Back on Road</h3>
-              <p className="text-xs text-slate-600 leading-relaxed">
-                Review computerized scan, approve upfront pricing, watch the repair in real time, and drive away with 12-month warranty peace of mind.
-              </p>
             </div>
           </div>
         </div>
@@ -291,51 +297,51 @@ export default function Home() {
           </div>
 
           <div className="overflow-x-auto">
-            <table className="w-full text-left text-xs sm:text-sm bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+            <table className="w-full text-left text-xs sm:text-sm bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden table-fixed min-w-[640px]">
               <thead className="bg-slate-100 text-slate-700 uppercase font-black tracking-wider text-[11px]">
                 <tr>
-                  <th className="p-4 sm:p-5">Comparison Factor</th>
-                  <th className="p-4 sm:p-5 bg-brand-navy text-white text-base">
+                  <th className="w-[32%] p-4 sm:p-5 align-middle">Comparison Factor</th>
+                  <th className="w-[34%] p-4 sm:p-5 bg-brand-navy text-white text-xs sm:text-sm font-black align-middle">
                     LD-77 Horus Mobile Mechanic
                   </th>
-                  <th className="p-4 sm:p-5 text-slate-500">Traditional Dealership / Shop</th>
+                  <th className="w-[34%] p-4 sm:p-5 text-slate-500 align-middle">Traditional Dealership / Shop</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-slate-200 text-slate-700">
                 <tr>
-                  <td className="p-4 sm:p-5 font-bold text-slate-900">Towing Cost</td>
-                  <td className="p-4 sm:p-5 font-black text-emerald-700 bg-brand-orange/5">
+                  <td className="p-4 sm:p-5 font-bold text-slate-900 align-middle">Towing Cost</td>
+                  <td className="p-4 sm:p-5 font-black text-emerald-700 bg-brand-orange/5 align-middle">
                     $0 Tow Fee (We Come To You!)
                   </td>
-                  <td className="p-4 sm:p-5 text-rose-600">$120 - $175 Tow Truck Hookup</td>
+                  <td className="p-4 sm:p-5 text-rose-600 align-middle">$120 - $175 Tow Truck Hookup</td>
                 </tr>
                 <tr>
-                  <td className="p-4 sm:p-5 font-bold text-slate-900">Wait & Downtime</td>
-                  <td className="p-4 sm:p-5 font-black text-emerald-700 bg-brand-orange/5">
+                  <td className="p-4 sm:p-5 font-bold text-slate-900 align-middle">Wait & Downtime</td>
+                  <td className="p-4 sm:p-5 font-black text-emerald-700 bg-brand-orange/5 align-middle">
                     30 - 45 Min Dispatch; Fixed Same Day
                   </td>
-                  <td className="p-4 sm:p-5 text-slate-600">2 to 4 Days In Backlog Queue</td>
+                  <td className="p-4 sm:p-5 text-slate-600 align-middle">2 to 4 Days In Backlog Queue</td>
                 </tr>
                 <tr>
-                  <td className="p-4 sm:p-5 font-bold text-slate-900">Where You Wait</td>
-                  <td className="p-4 sm:p-5 font-black text-emerald-700 bg-brand-orange/5">
+                  <td className="p-4 sm:p-5 font-bold text-slate-900 align-middle">Where You Wait</td>
+                  <td className="p-4 sm:p-5 font-black text-emerald-700 bg-brand-orange/5 align-middle">
                     Comfort of your couch, home desk, or office
                   </td>
-                  <td className="p-4 sm:p-5 text-slate-600">Noisy garage lobby with bad coffee</td>
+                  <td className="p-4 sm:p-5 text-slate-600 align-middle">Noisy garage lobby with bad coffee</td>
                 </tr>
                 <tr>
-                  <td className="p-4 sm:p-5 font-bold text-slate-900">Transparency & Inspection</td>
-                  <td className="p-4 sm:p-5 font-black text-emerald-700 bg-brand-orange/5">
+                  <td className="p-4 sm:p-5 font-bold text-slate-900 align-middle">Transparency & Inspection</td>
+                  <td className="p-4 sm:p-5 font-black text-emerald-700 bg-brand-orange/5 align-middle">
                     Watch the repair live in your driveway
                   </td>
-                  <td className="p-4 sm:p-5 text-slate-600">Hidden behind closed shop doors</td>
+                  <td className="p-4 sm:p-5 text-slate-600 align-middle">Hidden behind closed shop doors</td>
                 </tr>
                 <tr>
-                  <td className="p-4 sm:p-5 font-bold text-slate-900">Warranty Coverage</td>
-                  <td className="p-4 sm:p-5 font-black text-emerald-700 bg-brand-orange/5">
+                  <td className="p-4 sm:p-5 font-bold text-slate-900 align-middle">Warranty Coverage</td>
+                  <td className="p-4 sm:p-5 font-black text-emerald-700 bg-brand-orange/5 align-middle">
                     12-Month / 12,000-Mile Parts & Labor
                   </td>
-                  <td className="p-4 sm:p-5 text-slate-600">Varies (Often 30-90 days limited)</td>
+                  <td className="p-4 sm:p-5 text-slate-600 align-middle">Varies (Often 30-90 days limited)</td>
                 </tr>
               </tbody>
             </table>
