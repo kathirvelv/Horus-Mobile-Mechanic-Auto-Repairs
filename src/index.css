@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+  body {
+    @apply bg-slate-50 text-slate-800 antialiased selection:bg-brand-orange selection:text-white;
+  }
+}
+
+/* Custom glow and badges */
+.hero-gradient {
+  background: radial-gradient(circle at 50% 20%, #1B365D 0%, #0B1728 100%);
+}
+
+.card-hover-effect {
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.card-hover-effect:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 15px 30px -10px rgba(27, 54, 93, 0.15);
+}
+
+/* Shimmer animation for emergency badges */
+@keyframes emergencyShimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.emergency-bar-shimmer {
+  background: linear-gradient(90deg, #D9381E 0%, #FF5722 50%, #D9381E 100%);
+  background-size: 200% auto;
+  animation: emergencyShimmer 4s linear infinite;
+}
