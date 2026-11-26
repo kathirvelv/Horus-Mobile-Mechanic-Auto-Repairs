@@ -10,10 +10,10 @@ export default function Navbar() {
 
   const navLinks = [
     { name: 'Home', path: '/' },
-    { name: 'Services & Pricing', path: '/services' },
-    { name: 'Instant Dispatch', path: '/dispatch' },
+    { name: 'Services', fullName: 'Services & Pricing', path: '/services' },
+    { name: 'Dispatch', fullName: 'Instant Dispatch', path: '/dispatch' },
     { name: 'Service Areas', path: '/service-areas' },
-    { name: 'About Us', path: '/about' },
+    { name: 'About', fullName: 'About Us', path: '/about' },
     { name: 'Reviews', path: '/reviews' },
     { name: 'Contact', path: '/contact' },
   ];
@@ -61,18 +61,19 @@ export default function Navbar() {
           <Logo variant="full" />
 
           {/* Desktop Navigation Links */}
-          <nav className="hidden lg:flex items-center gap-6">
+          <nav className="hidden lg:flex items-center gap-3.5 xl:gap-5 flex-shrink-0">
             {navLinks.map((link) => (
               <Link
                 key={link.path}
                 to={link.path}
-                className={`text-sm font-semibold transition-colors duration-150 relative py-1 ${
+                className={`text-xs xl:text-sm font-semibold whitespace-nowrap transition-colors duration-150 relative py-1 ${
                   isActive(link.path)
                     ? 'text-brand-orange font-bold'
                     : 'text-slate-700 hover:text-brand-navy'
                 }`}
               >
-                {link.name}
+                <span className="hidden xl:inline">{link.fullName || link.name}</span>
+                <span className="xl:hidden">{link.name}</span>
                 {isActive(link.path) && (
                   <span className="absolute bottom-0 left-0 right-0 h-0.5 bg-brand-orange rounded-full" />
                 )}
